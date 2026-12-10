@@ -117,7 +117,7 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/733WEM4W3X'
   let dots = [], lost = 0, running = false, prev = 0;
   const lostEl = $('#lost');
   function newDot(t) {
-    return { c: el('circle', { r: 6 }, $('#gDots')), t, i: (Math.random() * 7) | 0, drop: Math.random() < .45, fall: 0 };
+    return { c: el('circle', { r: 6, opacity: 0 }, $('#gDots')), t, i: (Math.random() * 7) | 0, drop: Math.random() < .45, fall: 0 };
   }
   function tick(now) {
     if (!running) return;
@@ -151,7 +151,7 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/733WEM4W3X'
       d.c.setAttribute('cx', x);
       d.c.setAttribute('cy', y);
       d.c.setAttribute('fill', color);
-      d.c.style.opacity = op;
+      d.c.setAttribute('opacity', op);
     });
     requestAnimationFrame(tick);
   }

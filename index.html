@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Внедрение CRM Битрикс24 под ключ для B2B | Алексей Побережнюк</title>
+<meta name="description" content="Делаем бизнес системным: проектируем и внедряем управление под ключ на Битрикс24. Внедрение от 150 000 ₽, сопровождение от 9 000 ₽ в месяц. Работаем по всей России.">
+<link rel="canonical" href="https://murzzsite.github.io/acbussol-crm/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="От тушения пожаров к предсказуемым результатам">
+<meta property="og:description" content="Внедрение CRM Битрикс24 и настройка управления под ключ. Алексей Побережнюк, архитектор системного бизнеса.">
+<meta property="og:url" content="https://murzzsite.github.io/acbussol-crm/">
+<meta property="og:image" content="https://murzzsite.github.io/acbussol-crm/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f6f6">
+<link rel="icon" href="img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..700&family=Inter+Tight:wght@500..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Акселератор Бизнес Решений","founder":{"@type":"Person","name":"Алексей Побережнюк"},"areaServed":"RU","telephone":"+79318889089","email":"info@tomsk-bitrix24.site","address":{"@type":"PostalAddress","addressLocality":"Томск","streetAddress":"ул. Пролетарская, 27, офис 16"},"url":"https://murzzsite.github.io/acbussol-crm/"}</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#main"><img src="img/mark.png" alt="" width="40" height="36"><span>Алексей Побережнюк<small>Акселератор Бизнес Решений</small></span></a>
+  <nav class="nav" id="nav" aria-label="Разделы">
+    <a href="#scheme" data-roll>Как работаем</a>
+    <a href="#results" data-roll>Опыт</a>
+    <a href="#guarantee" data-roll>Гарантии</a>
+    <a href="#prices" data-roll>Цены</a>
+    <a href="#lead" data-roll>Контакты</a>
+  </nav>
+  <a class="top__phone" href="tel:+79318889089">+7 931 888-90-89</a>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"><i></i><i></i></button>
+</header>
+
+<main id="main">
+
+<section class="hero wrap">
+  <div class="hero__text">
+    <h1>От тушения пожаров к&nbsp;предсказуемым результатам</h1>
+    <p class="hero__lede">Мы не просто настраиваем CRM. Мы делаем ваш бизнес системным: проектируем и&nbsp;внедряем управление под ключ на&nbsp;Битрикс24 и&nbsp;передаём его команде, которая работает без нас.</p>
+    <div class="hero__act">
+      <a class="btn" href="#lead" data-magnetic="0.25">Разобрать ваш случай за 15 минут</a>
+      <a class="link" href="#scheme">Посмотреть, что меняется</a>
+    </div>
+  </div>
+  <figure class="hero__photo">
+    <img src="img/alexey.jpg" alt="Алексей Побережнюк" width="460" height="575" fetchpriority="high">
+    <figcaption><b>Алексей Побережнюк</b>Архитектор системного бизнеса. 35 лет в&nbsp;бизнесе, партнёр Битрикс24 с&nbsp;2016 года.</figcaption>
+  </figure>
+</section>
+
+<section class="scheme" id="scheme">
+  <div class="scheme__pin">
+    <div class="wrap scheme__in">
+      <div class="scheme__head">
+        <h2>Один и тот же бизнес до и после проекта</h2>
+        <ol class="steps" id="steps">
+          <li class="is-on"><b>Сейчас</b><p>Заявки, вопросы и «горящие» клиенты идут через собственника. Что-то по дороге теряется.</p></li>
+          <li><b>Анализ и аудит</b><p>Разговариваем с руководством и ключевыми сотрудниками, находим, где рвётся процесс.</p></li>
+          <li><b>Проект</b><p>Раскладываем работу по ролям: этапы, ответственные, сроки. Это ложится в техническое задание.</p></li>
+          <li><b>Внедрение и обучение</b><p>Настраиваем Битрикс24 по заданию и учим сотрудников работать в нём.</p></li>
+          <li><b>Сопровождение</b><p>Заявки идут по маршруту сами, а вы смотрите отчёт и вмешиваетесь только по делу.</p></li>
+        </ol>
+      </div>
+      <div class="board">
+        <div class="board__bar">
+          <span id="boardState">Ручное управление</span>
+          <span class="board__count">Потерялось по дороге: <b id="lost">0</b></span>
+        </div>
+        <svg id="map" role="img" aria-label="Схема: сначала все задачи идут через собственника, затем выстраиваются в последовательный процесс по ролям">
+          <g id="gLanes"></g><g id="gChaos"></g><g id="gFlow"></g><g id="gNodes"></g><g id="gDots"></g>
+        </svg>
+        <p class="board__note">Это упрощённая схема для наглядности, а не данные конкретной компании.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap" id="start">
+  <h2>С чего начать, зависит от того, где болит</h2>
+  <div class="sit">
+    <div class="sit__list" role="tablist" aria-label="Ситуации">
+      <button type="button" role="tab" aria-selected="true" data-sit="0">Бизнес тонет в хаосе</button>
+      <button type="button" role="tab" aria-selected="false" data-sit="1">Компания выросла, контроль ослаб</button>
+      <button type="button" role="tab" aria-selected="false" data-sit="2">Система есть, не хватает процесса</button>
+      <button type="button" role="tab" aria-selected="false" data-sit="3">Падают продажи</button>
+    </div>
+    <div class="sit__out" role="tabpanel" aria-live="polite">
+      <p class="sit__who" id="sitWho">Собственник тушит пожар за пожаром и хочет вернуть управляемость.</p>
+      <h3 id="sitStep">Быстрая стабилизация: берём один самый важный процесс</h3>
+      <p id="sitText">Не перестраиваем всё сразу. Выбираем участок, где потери самые заметные, описываем его и настраиваем. Дальше расширяем по результату.</p>
+      <a class="btn btn--line" href="#lead" id="sitGo">Начать с этого</a>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap">
+  <h2>Что должно измениться в цифрах</h2>
+  <p class="lead">Это ориентиры по опыту наших проектов. Итог зависит от ваших процессов и дисциплины команды, поэтому цели фиксируем под вашу компанию.</p>
+  <table class="shift">
+    <thead><tr><th scope="col">Показатель</th><th scope="col">Обычно было</th><th scope="col">К чему приходим</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Ответ на заявку</th><td>часы</td><td>минуты</td></tr>
+      <tr><th scope="row">Забытые заявки</th><td>30-40%</td><td>ни одной без ответственного</td></tr>
+      <tr><th scope="row">Ручной ввод и рутина на сотрудника</th><td>6-8 ч в неделю</td><td>1,5-2 ч</td></tr>
+      <tr><th scope="row">Новичок входит в работу</th><td>2-3 недели</td><td>2-3 дня</td></tr>
+      <tr><th scope="row">Просроченные задачи</th><td>замечают по жалобам</td><td>напоминания и контроль ответственных</td></tr>
+      <tr><th scope="row">Конверсия и выручка</th><td>как повезёт с менеджером</td><td>рост на 20-50%</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="block block--tint">
+  <div class="wrap calc">
+    <div>
+      <h2>Сколько денег проходит мимо</h2>
+      <p class="lead">Подставьте свои цифры. Расчёт показывает порядок суммы, с которой стоит сравнивать цену внедрения.</p>
+      <form id="calc" onsubmit="return false">
+        <label>Обращений в месяц <output id="oLeads"></output>
+          <input type="range" id="cLeads" min="10" max="1000" step="10" value="100"></label>
+        <label>Из них теряется <output id="oLost"></output>
+          <input type="range" id="cLost" min="5" max="60" step="1" value="30"></label>
+        <label>Из обработанной заявки в сделку доходит <output id="oConv"></output>
+          <input type="range" id="cConv" min="1" max="60" step="1" value="15"></label>
+        <label>Средний чек <output id="oCheck"></output>
+          <input type="range" id="cCheck" min="5000" max="1000000" step="5000" value="50000"></label>
+      </form>
+    </div>
+    <div class="calc__res" aria-live="polite">
+      <p>По этим цифрам мимо проходит примерно</p>
+      <strong id="cSum">225 000 ₽</strong>
+      <p>выручки в месяц</p>
+      <p class="calc__small" id="cNote"></p>
+      <p class="calc__small">Это оценка по вашим допущениям, а не обещание дохода.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap" id="results">
+  <h2>Опыт управления, а не взгляд со стороны</h2>
+  <p class="lead">До партнёрства с Битрикс24 Алексей сам руководил продажами и производством и внедрял системы управления в действующем бизнесе.</p>
+  <div class="cases">
+    <article class="case case--big">
+      <h3>ГК «ТИСК», 2010-2015</h3>
+      <div class="bars" id="bars">
+        <div class="bar"><i style="--h:.004"></i><b>0,15 млн ₽</b><span>выручка в 2010</span></div>
+        <div class="bar"><i style="--h:1"></i><b>207 млн ₽</b><span>выручка в 2015</span></div>
+      </div>
+      <p>Система продаж и мотивации, внедрение CRM, контроль качества и производственных планов, партнёрская сеть перевозчиков. Компания вышла в лидеры рынка инертных материалов, работала без дебиторской задолженности и с полной загрузкой производства на следующий год.</p>
+    </article>
+    <article class="case">
+      <h3>ТЗРО, 2006-2007</h3>
+      <p class="case__big">Рост впервые за 15 лет</p>
+      <p>Организован маркетинг, учёт и анализ движения товаров, новая мотивация отделов сбыта и маркетинга, обучение продажам. План 2007 года выполнен и перевыполнен за счёт рентабельности.</p>
+    </article>
+  </div>
+  <h3 class="sub">Проекты команды</h3>
+  <dl class="projects">
+    <div><dt>Деловой Партнёр ОТ</dt><dd>Единая CRM объединила офисы и направления и автоматизировала продажи.</dd></div>
+    <div><dt>Превентива Бизнес Сервис</dt><dd>Автоматизация учёта и документов вернула время на развитие.</dd></div>
+    <div><dt>Солагифт</dt><dd>Все каналы заявок собраны в одной системе, работа с клиентами стала прозрачной.</dd></div>
+    <div><dt>Промпост</dt><dd>Отдел продаж под контролем и с предсказуемым результатом.</dd></div>
+    <div><dt>Сибирский Машиностроитель</dt><dd>Управление продажами, сервисом и производством.</dd></div>
+    <div><dt>Юридическая компания «Аргос»</dt><dd>Бизнес стало проще контролировать, команда работает продуктивнее.</dd></div>
+    <div><dt>Деловой стиль</dt><dd>Каждая задача, решение и документ под контролем руководителя.</dd></div>
+    <div><dt>Речной терминал</dt><dd>Продажи видны в реальном времени, от прогноза до выполнения плана.</dd></div>
+  </dl>
+</section>
+
+<section class="block block--tint" id="guarantee">
+  <div class="wrap guar">
+    <div class="guar__head">
+      <h2>«Дорого. А какие гарантии?»</h2>
+      <p class="lead">Честный вопрос. Обещать рост продаж не может никто, зато можно заранее знать, что будет сделано, за какой срок и за какие деньги.</p>
+    </div>
+    <ul class="guar__list">
+      <li><b>Сначала задание, потом настройка</b>В техническом задании описано, как ваши процессы будут устроены в Битрикс24, в какой последовательности, в какие сроки и за какую цену. Вы его согласуете.</li>
+      <li><b>Можно начать с одного процесса</b>Например, с продаж. Увидите, как мы работаем, и только потом решите, расширять ли систему.</li>
+      <li><b>Месяц поддержки после запуска бесплатно</b>Консультируем, а в конце месяца проверяем, как команда работает в CRM, и разбираем ошибки.</li>
+      <li><b>Гарантия на настройки</b>Если в настройках, сделанных по заданию, обнаружится неисправность, устраняем её оперативно и бесплатно. Срок гарантии прописываем в договоре.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block wrap" id="prices">
+  <h2>Цены</h2>
+  <ul class="price">
+    <li><div><b>Внедрение CRM</b><span>Анализ, проект, настройка и обучение команды. Точную сумму фиксируем в задании.</span></div><em>от 150 000 ₽</em></li>
+    <li><div><b>Сопровождение и техподдержка</b><span>Персональный менеджер и команда вместо одного специалиста в штате.</span></div><em>от 9 000 ₽ в месяц</em></li>
+    <li><div><b>Обучение CRM</b><span>Чтобы сотрудники пользовались системой, а не обходили её.</span></div><em>15 000 ₽</em></li>
+    <li><div><b>Программное обеспечение CRM</b><span>Подберём тариф Битрикс24 под нужные вам функции.</span></div><em>от 2 490 ₽ в месяц</em></li>
+  </ul>
+</section>
+
+<section class="block wrap about">
+  <div>
+    <h2>Кто ведёт ваш проект</h2>
+    <p class="lead">Алексей Побережнюк: 35 лет в бизнесе, от отдела продаж до управления компаниями. Сам работает в той системе, которую рекомендует, и ведёт курсы о том, как понимать бизнес и выбирать систему под него.</p>
+  </div>
+  <ul class="team">
+    <li><b>Бизнес-аналитики</b>задают вопросы, которые вскрывают настоящие причины проблем.</li>
+    <li><b>Проектные менеджеры</b>ведут проект так, чтобы команда работала спокойно.</li>
+    <li><b>ИТ-специалисты</b>строят систему, которой люди доверяют и пользуются каждый день.</li>
+    <li><b>Вместе больше 10 лет</b>каждый в команде сертифицирован по Битрикс24.</li>
+  </ul>
+</section>
+
+<section class="block wrap">
+  <div class="gift">
+    <div>
+      <h2>Пока не готовы к разговору, проверьте сами</h2>
+      <p>Гайд «Где ваш бизнес теряет заявки и контроль»: шесть точек потерь, чек-лист самопроверки и три вопроса подрядчику. В Telegram-боте перед ним короткая игра на три ситуации из жизни руководителя.</p>
+    </div>
+    <div class="gift__act">
+      <a class="btn" href="https://t.me/CRM_abs_bot" target="_blank" rel="noopener" data-magnetic="0.25">Пройти в Telegram</a>
+      <a class="link" href="https://guide-generator.leestygpt.workers.dev/g/acbussol-crm-bitrix24" target="_blank" rel="noopener">Читать гайд в браузере</a>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap faq">
+  <h2>Частые вопросы</h2>
+  <details><summary>Мы не из Томска. Это проблема?</summary><p>Нет. Работаем по всей России.</p></details>
+  <details><summary>У нас уже есть CRM или своя система. Всё придётся переделывать?</summary><p>Не обязательно. Если система работает и не хватает одного процесса, добавляем его пакетом расширения и сопровождаем.</p></details>
+  <details><summary>Сколько времени займёт внедрение?</summary><p>Зависит от числа процессов и отделов. Сроки по этапам записываются в техническое задание до начала настройки.</p></details>
+  <details><summary>Что происходит на первой встрече?</summary><p>Пятнадцать минут разговора: смотрим, где теряются деньги, и называем порядок действий на ближайшие месяцы.</p></details>
+</section>
+
+<section class="block block--tint" id="lead">
+  <div class="wrap lead2">
+    <div>
+      <h2>Расскажите, где теряете больше всего</h2>
+      <p class="lead">За 15 минут разберём вашу ситуацию и наметим, с какого процесса начать.</p>
+      <ul class="contacts">
+        <li><span>Телефон</span><a href="tel:+79318889089">+7 931 888-90-89</a></li>
+        <li><span>Мессенджеры</span><div><b>+7 923 432-35-00</b><br><a href="https://t.me/+79234323500" target="_blank" rel="noopener">Telegram</a> <a href="https://wa.me/79234323500" target="_blank" rel="noopener">WhatsApp</a> и Max по этому номеру</div></li>
+        <li><span>Почта</span><a href="mailto:info@tomsk-bitrix24.site">info@tomsk-bitrix24.site</a></li>
+        <li><span>Офис</span><div>Томск, ул. Пролетарская, 27, 3 этаж, офис 16<br>Пн-Пт с 08:00 до 20:00</div></li>
+      </ul>
+    </div>
+    <form class="form" id="leadForm" novalidate>
+      <label>Имя<input type="text" name="name" autocomplete="name" required></label>
+      <label>Телефон или Telegram<input type="text" name="phone" autocomplete="tel" required></label>
+      <label>Ситуация
+        <select name="situation" id="fSit">
+          <option>Бизнес тонет в хаосе</option>
+          <option>Компания выросла, контроль ослаб</option>
+          <option>Система есть, не хватает процесса</option>
+          <option>Падают продажи</option>
+          <option>Другое</option>
+        </select></label>
+      <label>Чем занимается компания, сколько человек в продажах<textarea name="comment" rows="3" placeholder="По желанию"></textarea></label>
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="agree"><input type="checkbox" name="consent"> <span>Даю согласие на обработку персональных данных по <a href="privacy.html" target="_blank">политике конфиденциальности</a></span></label>
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="form__note" id="formNote" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot wrap">
+  <div><b>Акселератор Бизнес Решений</b><br>ИП Побережнюк А.К., ИНН 701705293188, ОГРНИП 319703100076849</div>
+  <div class="foot__links">
+    <a href="https://tomsk.bitrix24.site" target="_blank" rel="noopener">Основной сайт</a>
+    <a href="https://t.me/CRM_Bitrix24_for_business" target="_blank" rel="noopener">Telegram-канал</a>
+    <a href="https://vk.ru/alexeypoberezhnyuk" target="_blank" rel="noopener">ВКонтакте</a>
+    <a href="https://rutube.ru/channel/49887884/" target="_blank" rel="noopener">Rutube</a>
+    <a href="https://www.youtube.com/@acbussol_bitrix24" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://max.ru/id701705293188_biz" target="_blank" rel="noopener">Max</a>
+    <a href="privacy.html">Конфиденциальность</a>
+  </div>
+</footer>
+
+<script src="motion.js" defer></script>
+<script src="script.js" defer></script>
+<script>(function(){try{var u="https://lead-relay.leestygpt.workers.dev/hit",d=JSON.stringify({s:"acbussol-crm",p:location.pathname||"/",r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
+</body>
+</html>
